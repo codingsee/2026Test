@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>자료구조 수행평가</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* 수행평가 1~3과 같은 시험지 틀. 1차=주황, 2차=청록, 3차=보라. '~입니다'체. */
+:root{color-scheme:light dark;
+ --bg:light-dark(#f4f5f8,#11141b);--card:light-dark(#fff,#1a1f29);--ink:light-dark(#1b2130,#e8ebf2);
+ --mut:light-dark(#5d6677,#9aa3b5);--line:light-dark(#dfe3ea,#2c3342);--ac:light-dark(#5b3cc4,#9d86ff);
+ --c1:light-dark(#e8590c,#ff8a3d);--c2:light-dark(#0b7285,#3bc9db);--c3:light-dark(#5b3cc4,#9d86ff);
+ --soft:light-dark(#eef0f5,#232937)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans KR","Noto Sans KR",system-ui,sans-serif}
+header{background:var(--ink);color:var(--bg);padding:14px max(4vw,16px)}
+header b{font-size:18px}
+main{max-width:980px;margin:0 auto;padding:4px 16px 64px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,3vw,26px);margin:14px 0}
+h1{font-size:clamp(26px,4vw,36px);line-height:1.15;margin:0 0 8px;text-wrap:balance}
+.mut{color:var(--mut)}
+.go{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0 6px}
+.go a{display:flex;flex-direction:column;gap:2px;padding:20px 18px 18px;border:1px solid var(--line);border-top:6px solid var(--k);border-radius:14px;background:var(--card);color:var(--ink);text-decoration:none}
+.go a:hover{background:color-mix(in srgb,var(--k) 8%,var(--card))}
+.go a:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.go .n{font-size:15px;font-weight:700;color:var(--k)}
+.go .t{font-size:23px;font-weight:700;line-height:1.3}
+.go .s{font-size:14px;color:var(--mut);margin-top:4px}
+.go .m{margin-top:14px;font-weight:700;color:var(--k)}
+.msg{padding:10px 14px;border-radius:10px;margin:10px 0;font-weight:600;background:var(--soft)}
+@media(max-width:600px){.go{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header><b>자료구조 수행평가</b></header>
+<main>
+<div class="card">
+<h1>자료구조 수행평가</h1>
+<p class="mut" style="margin:0">선생님이 알려 준 차수를 누릅니다. 누르면 그 수행평가 화면으로 들어갑니다.</p>
+<nav class="go" aria-label="수행평가 선택">
+ <a href="pa1/" style="--k:var(--c1)"><span class="n">1차</span><span class="t">스택과 큐</span><span class="s">학번, 이름이 필요합니다</span><span class="m">들어가기 →</span></a>
+ <a href="pa2/" style="--k:var(--c2)"><span class="n">2차</span><span class="t">리스트와 집합</span><span class="s">학번, 이름, 시험 코드가 필요합니다</span><span class="m">들어가기 →</span></a>
+ <a href="pa3/" style="--k:var(--c3)"><span class="n">3차</span><span class="t">원형 큐</span><span class="s">학번, 이름, 시험 코드가 필요합니다</span><span class="m">들어가기 →</span></a>
+</nav>
+<div class="msg">시험 중에는 다른 탭과 시크릿 창을 쓰지 않습니다.</div>
+<div class="msg">각 평가의 마지막 화면에서 결과를 복사해 구글폼으로 제출해야 평가가 끝납니다.</div>
+</div>
+</main>
+</body>
+</html>
